@@ -50,3 +50,14 @@ footer{height:55px;border-top:1px solid var(--line);display:flex;align-items:cen
 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;background:#a5a8bd;box-shadow:0 0 9px rgba(165,168,189,.25)}
 .state{color:#898ba4;text-align:right}
 @media(max-width:600px){.topbar{padding:0 16px;height:56px}nav{gap:13px;font-size:11px}nav a:nth-child(1),nav a:nth-child(2){display:none}.hero{min-height:calc(100vh - 111px)}h1{letter-spacing:-4px}.subline{font-size:13px}.status-main{padding-top:42px}.status-panel{padding:10px}.status-row{font-size:10px}footer{padding:0 16px;font-size:10px}}
+
+/* Live ASTRYX status colors */
+.status-check.green{background:rgba(46,204,113,.18);color:#2ecc71}
+.status-check.yellow{background:rgba(241,196,15,.18);color:#f1c40f}
+.status-check.red{background:rgba(231,76,60,.18);color:#e74c3c}
+.dot.green{background:#2ecc71;box-shadow:0 0 9px rgba(46,204,113,.45)}
+.dot.yellow{background:#f1c40f;box-shadow:0 0 9px rgba(241,196,15,.45)}
+.dot.red{background:#e74c3c;box-shadow:0 0 9px rgba(231,76,60,.45)}
+.state.green{color:#2ecc71}
+.state.yellow{color:#f1c40f}
+.state.red{color:#e74c3c}
